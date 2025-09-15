@@ -8,7 +8,7 @@ let h2=document.querySelector("h2");
 
 let btnsArr=["red","yellow","green","orange"];
 
-document.addEventListener("keypress",function(){
+document.addEventListener("keypress touchstart",function(){
 if(Started==false)
 {
     console.log("game is started");
