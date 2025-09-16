@@ -57,7 +57,7 @@ function checkAnswer() {
             setTimeout(levelUp,1000);
         }
     } else {
-        h3.innerHTML = `Game Over!!! <br> Your Score was <b>${level}</b><br>Enter any key to Start again`;
+        h3.innerHTML = `Game Over!!! <br> Your Score was <b>${level}</b><br>Press key any to start`;
         if(highScore<level){
             highScore=level;
             h2.append(`  Highest Score: ${highScore}`);
